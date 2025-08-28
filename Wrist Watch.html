@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Intro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="introVideo" autoplay muted width="640" height="360">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+
+    <script>
+        // Wait for the video to end
+        document.getElementById("introVideo").addEventListener("ended", function() {
+            window.location.href = "Landingpage.html";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=AbeeZee&family=Metropolis:wght@700&display=swap');
+
+/* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Make the whole page snap vertically */
+.container {
+    height: 100vh;
+    scroll-snap-type: y mandatory;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+}
+
+/* Each full-screen section */
+.snap-section {
+    scroll-snap-align: start;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Body styling */
+body {
+    font-family: 'Metropolis', sans-serif;
+    background-image: linear-gradient(to left,#929292, #BDBDBD);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #65656512;
+    border-radius: 50vh;
+    margin: -5vh auto 0 auto;  /* Top margin + horizontal centering */
+    padding: 1.2vh 0;
+    width: 170vh;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 12vh;
+}
+
+.navbar ul li {
+    margin: 0 20px;
+}
+
+.navbar ul li a {
+    border-radius: 50px;
+    letter-spacing: 0.2em;
+    color: white;
+    text-decoration: none;
+    font-family: 'AbeeZee', sans-serif;
+    font-size: 0.8rem;
+    padding: 1.2vh 12px;
+    transition: 
+        background-color 0.3s ease, 
+        padding 0.3s ease,
+        font-size 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    background-color: #555;
+    padding: 1.2vh 40px;
+    font-size: 0.9rem;
+}
+
+/* Title section */
+.Title {
+    margin-left: 4%;
+    margin-top: 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.Title img,
+#section01,
+#section02,
+.navbar {
+    transition: transform 0.3s ease-out;
+    will-change: transform;
+}
+
+/* DRY and DEN text */
+#section01, #section02 {
+    font-size: 5rem;
+    color: white;
+    letter-spacing: 0.9em;
+    font-weight: bold;
+    flex: 1 1 100px;
+}
+
+#section01 {
+    cursor: default;
+    margin-right: -2%;
+    text-align: right;
+}
+
+#section02 {
+    cursor: default;
+    margin-left: 3%;
+    text-align: left;
+}
+
+/* Main image */
+.Title img {
+    max-width: 200px;
+    height: auto;
+    margin: 0 20px;
+    cursor: default;
+}
+
+/* Slogan */
+#slogan {
+    cursor: default;
+    letter-spacing: 0.2em;
+    color: white;
+    width: 100%;
+    margin-top: 5%;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.revealText {
+    margin-right: 11%;
+    display: none;
+    text-align: center;
+    color: white;
+    font-size:1rem;
+    opacity: 0;
+    transition: opacity 0.8s ease-in;
+    text-align: right;
+}
